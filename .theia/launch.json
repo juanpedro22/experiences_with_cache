@@ -1,0 +1,16 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang",
+      "type": "ccs-debug",
+      "request": "launch",
+      "projectInfo": {
+        "name": "dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang",
+        "resourceId": "/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang"
+      }
+    }
+  ]
+}

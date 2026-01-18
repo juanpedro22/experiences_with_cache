@@ -1,0 +1,36 @@
+[C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc_tmp] Parsing file ...
+Found section 0 with adddress 0x00000000, size 0x00000040 bytes
+Found section 1 with adddress 0x7009da40, size 0x000139e0 bytes
+Found section 2 with adddress 0x700b1420, size 0x00001578 bytes
+Found section 3 with adddress 0x700b29a0, size 0x00000cf0 bytes
+Found section 4 with adddress 0x700b3690, size 0x000004a0 bytes
+Found section 5 with adddress 0x700b3b30, size 0x000003c0 bytes
+Found section 6 with adddress 0x700b3ef0, size 0x000001c0 bytes
+Found section 7 with adddress 0x700b40b0, size 0x00000008 bytes
+Found section 8 with adddress 0x700b40b8, size 0x00000580 bytes
+[C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc_tmp] Found 9 sections. 9 are non-XIP sections, 0 are XIP sections, NON-XIP entryPoint = 0x00000000
+Merging section @ 0x700b1420 of size 0x00001578, with section @ 0x7009da40 of size 0x000139e0
+Merging section @ 0x700b3690 of size 0x000004a0, with section @ 0x700b29a0 of size 0x00000cf0
+Merging section @ 0x700b3b30 of size 0x000003c0, with section @ 0x700b29a0 of size 0x00001190
+Merging section @ 0x700b3ef0 of size 0x000001c0, with section @ 0x700b29a0 of size 0x00001550
+Merging section @ 0x700b40b0 of size 0x00000008, with section @ 0x700b29a0 of size 0x00001710
+Merging section @ 0x700b40b8 of size 0x00000580, with section @ 0x700b29a0 of size 0x00001718
+Writing section header  #0, adddress 0x00000000, size 0x00000040 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x00000000, size 0x00000040 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section header  #1, adddress 0x7009da40, size 0x00014f58 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x7009da40, size 0x000139e0 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x700b1420, size 0x00001578 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section header  #2, adddress 0x700b29a0, size 0x00001c98 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x700b29a0, size 0x00000cf0 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x700b3690, size 0x000004a0 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x700b3b30, size 0x000003c0 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x700b3ef0, size 0x000001c0 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x700b40b0, size 0x00000008 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+Writing section data with adddress 0x700b40b8, size 0x00000580 bytes to file [C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc]
+[C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc] Parsing file ...
+Found section 0 with adddress 0x00000000, size 0x00000040 bytes
+Found section 1 with adddress 0x7009da40, size 0x00014f58 bytes
+Found section 2 with adddress 0x700b29a0, size 0x00001c98 bytes
+[C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc] Found 3 sections. 3 are non-XIP sections, 0 are XIP sections, NON-XIP entryPoint = 0x00000000
+[C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc_xip] Parsing file ...
+[C:/Users/juan_/workspace_ccstheia/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang/Debug/dpl_demo_am243x-lp_r5fss0-0_nortos_ti-arm-clang.rprc_xip] Found 0 sections. 0 are non-XIP sections, 0 are XIP sections, NON-XIP entryPoint = 0x00000000
